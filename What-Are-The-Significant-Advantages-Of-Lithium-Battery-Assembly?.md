@@ -12,7 +12,7 @@
 
 <h2>•Highly Dense Energy</h2>
 
-<p>Battery Cell Assembly provides the market for rechargeable batteries&#8217; maximum energy density. As a result, charging a lithium-ion battery is simpler, quicker, and more durable.</p>
+<p><strong><a href="https://sztaipu.com/battery-process/">Battery Cell Assembly</a></strong> provides the market for rechargeable batteries&#8217; maximum energy density. As a result, charging a lithium-ion battery is simpler, quicker, and more durable.</p>
 
 <p>Even when compared to batteries made of lithium iron phosphate, this results in a battery that is overall more powerful.</p>
 
